@@ -24,7 +24,7 @@ export const experienceData = [
     title: "Software Developer",
     company: "Vesko",
     location: "Finland",
-    timeline: "Jan 2025 - Present",
+    timeline: "Jan 2025 - Jan 2026",
   },
   {
     title: "Application Developer Intern",
